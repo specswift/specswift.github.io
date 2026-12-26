@@ -3,8 +3,9 @@
 Open-source commercial construction estimating reference maintained by **[SpecSwift](https://specswift.com/)** — self-serve 2-minute Bid-Day Gotcha Briefs across all 35 CSI MasterFormat divisions.
 
 - **Live HTML Reference Sheet:** [https://specswift.github.io/](https://specswift.github.io/)
+- **Open-Source Spec Section & Orphan Parser (MIT):** [https://github.com/specswift/spec-section-detector](https://github.com/specswift/spec-section-detector)
 - **Machine-Readable JSON Dataset:** [`csi-prebid-checklist.json`](./csi-prebid-checklist.json)
-- **85 6-Digit CSI Section Bid-Trap Playbooks:** [https://specswift.com/csi/](https://specswift.com/csi/)
+- **110 Commercial 6-Digit Spec Section Bid-Trap Playbooks:** [https://specswift.com/csi/](https://specswift.com/csi/)
 - **100 Commercial Construction Testing & Material Standards:** [https://specswift.com/standards/](https://specswift.com/standards/)
 - **12 Standard Contract Form Red-Flag Decoders (AIA, ConsensusDocs, EJCDC, FAR):** [https://specswift.com/contracts/](https://specswift.com/contracts/)
 - **120 Commercial Blueprint & Spec Acronym Dictionary:** [https://specswift.com/glossary/](https://specswift.com/glossary/)
@@ -13,18 +14,20 @@ Open-source commercial construction estimating reference maintained by **[SpecSw
 - **Full Master Estimator Directory:** [https://specswift.com/directory/](https://specswift.com/directory/)
 
 ## Free Ungated Browser Calculators, Builders & Templates
-1. **[Spec PDF Preflight & Local Browser OCR](https://specswift.com/tools/spec-preflight/)** — Count CSI MasterFormat sections, scanned image pages, and Division 00/01 red-flag keywords locally in your browser.
-2. **[Markup vs. Gross Margin & Surety Bond Calculator](https://specswift.com/tools/markup-margin-bond-calculator/)** — Convert ASC 606 gross margin vs. markup and solve SFAA Class B sliding-scale bond-on-bond gross-up.
-3. **[True Hourly Labor Burden & Davis-Bacon Fringe Calculator](https://specswift.com/tools/labor-burden-davis-bacon-calculator/)** — Calculate productive hourly labor burden (1,650 vs. 2,080 hrs) and 29 CFR Part 5 cash-fringe payroll tax drag.
-4. **[Unpriced Pre-Bid Scope Letter & GC Bid-Leveling Matrix](https://specswift.com/tools/scope-letter-bid-leveling/)** — Build 24–48 hr subcontractor scope letters (with AIA A401 Exhibit survival) and 3-sub GC plug matrices.
-5. **[Earthwork BCY / LCY / CCY Shrink-Swell & Spoils Calculator](https://specswift.com/tools/earthwork-shrink-swell-calculator/)** — Convert bank, loose, and compacted cubic yards across 10 soil/rock classes plus footing displacement truckloads.
-6. **[Retainage Cash-Flow Drag & Financing Interest Calculator](https://specswift.com/tools/retainage-cash-flow-calculator/)** — Model 5% vs. 10% retainage working-capital troughs, credit-line APR interest drag, and net margin erosion.
-7. **[50-State Mechanic’s Lien & Preliminary Notice Calculator](https://specswift.com/tools/lien-deadline-calculator/)** — Compute state statutory preliminary notice, NOI, and lien recording deadlines with .ics calendar export.
-8. **[Change Order Pricing & CSI 01 26 00 Markup Cap Calculator](https://specswift.com/tools/change-order-calculator/)** — Quantify P&L margin loss from 5%/5% Division 01 OH&P caps and export itemized COR pricing sheets.
-9. **[15-Trade Bid Proposal Exclusions Builder](https://specswift.com/tools/bid-exclusions/)** — Generate CSI-cited proposal scope clarifications and exclusions ready for bid-day letterhead.
-10. **[10-Factor Bid Go / No-Go Risk Scorecard](https://specswift.com/tools/bid-go-no-go-scorecard/)** — Score commercial contract risk, retainage, liquidated damages, and labor exposure in 60 seconds.
-11. **[Pre-Bid RFI & CSI 01 25 00 Or-Equal Builder](https://specswift.com/tools/pre-bid-rfi-generator/)** — Draft structured pre-bid RFIs and substitution requests before the specification cutoff date.
-12. **[8 Free Excel (.csv) & Word (.doc) Estimating Templates](https://specswift.com/templates/)** — Download zero-login Bid Leveling, Div 01 Cost Matrix, RFI Log, Scope Letter, and A401 Redline Rider files.
+1. **[50-Division Cost-Code, 16-to-50 Crosswalk & 14-Orphan Scope Finder](https://specswift.com/tools/cost-code-division-crosswalk/)** — Crosswalk legacy pre-2004 16-division cost codes to 50 divisions, spot 14 multi-division orphaned scopes, and print a 1-page estimator desk sheet.
+2. **[Local Browser Construction Spec Addendum Diff & Risk Scanner](https://specswift.com/tools/spec-addendum-diff/)** — Compare Original Spec PDFs against Addendum PDFs 100% locally in your browser to highlight newly slipped-in cost traps.
+3. **[Spec PDF Preflight & Local Browser OCR](https://specswift.com/tools/spec-preflight/)** — Count specification divisions, scanned image pages, and Division 00/01 red-flag keywords locally in your browser.
+4. **[Markup vs. Gross Margin & Surety Bond Calculator](https://specswift.com/tools/markup-margin-bond-calculator/)** — Convert ASC 606 gross margin vs. markup and solve SFAA Class B sliding-scale bond-on-bond gross-up.
+5. **[True Hourly Labor Burden & Davis-Bacon Fringe Calculator](https://specswift.com/tools/labor-burden-davis-bacon-calculator/)** — Calculate productive hourly labor burden (1,650 vs. 2,080 hrs) and 29 CFR Part 5 cash-fringe payroll tax drag.
+6. **[Unpriced Pre-Bid Scope Letter & GC Bid-Leveling Matrix](https://specswift.com/tools/scope-letter-bid-leveling/)** — Build 24–48 hr subcontractor scope letters (with AIA A401 Exhibit survival) and 3-sub GC plug matrices.
+7. **[Earthwork BCY / LCY / CCY Shrink-Swell & Spoils Calculator](https://specswift.com/tools/earthwork-shrink-swell-calculator/)** — Convert bank, loose, and compacted cubic yards across 10 soil/rock classes plus footing displacement truckloads.
+8. **[Retainage Cash-Flow Drag & Financing Interest Calculator](https://specswift.com/tools/retainage-cash-flow-calculator/)** — Model 5% vs. 10% retainage working-capital troughs, credit-line APR interest drag, and net margin erosion.
+9. **[50-State Mechanic’s Lien & Preliminary Notice Calculator](https://specswift.com/tools/lien-deadline-calculator/)** — Compute state statutory preliminary notice, NOI, and lien recording deadlines with .ics calendar export.
+10. **[Change Order Pricing & Section 01 26 00 Markup Cap Calculator](https://specswift.com/tools/change-order-calculator/)** — Quantify P&L margin loss from 5%/5% Division 01 OH&P caps and export itemized COR pricing sheets.
+11. **[15-Trade Bid Proposal Exclusions Builder](https://specswift.com/tools/bid-exclusions/)** — Generate spec-cited proposal scope clarifications and exclusions ready for bid-day letterhead.
+12. **[10-Factor Bid Go / No-Go Risk Scorecard](https://specswift.com/tools/bid-go-no-go-scorecard/)** — Score commercial contract risk, retainage, liquidated damages, and labor exposure in 60 seconds.
+13. **[Pre-Bid RFI & Section 01 25 00 Or-Equal Builder](https://specswift.com/tools/pre-bid-rfi-generator/)** — Draft structured pre-bid RFIs and substitution requests before the specification cutoff date.
+14. **[8 Free Excel (.csv) & Word (.doc) Estimating Templates](https://specswift.com/templates/)** — Download zero-login Bid Leveling, Div 01 Cost Matrix, RFI Log, Scope Letter, and A401 Redline Rider files.
 
 ## 18-Item Commercial Cross-Trade Scope Split Matrix
 | Scope Gap Item | CSI Sections | Typical Furnish | Typical Install | Power / Tie-In |
