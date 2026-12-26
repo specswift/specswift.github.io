@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open CSI MasterFormat Pre-Bid Spec Checklist &amp; Scope Split Matrix | SpecSwift</title>
+  <meta name="description" content="Open-source commercial construction CSI MasterFormat pre-bid specification checklist, 12-item cross-trade scope split matrix, and 50-state retainage reference maintained by SpecSwift." />
+  <link rel="canonical" href="https://specswift.github.io/" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #fafaf9; color: #0b1320; margin: 0; line-height: 1.6; }
+    header { background: #0b1320; color: #fff; border-bottom: 4px solid #c2410c; padding: 2.5rem 1.25rem; }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 1.25rem; }
+    h1 { font-size: 2rem; margin: 0.4rem 0 0.75rem; line-height: 1.2; }
+    h2 { font-size: 1.35rem; margin-top: 2.25rem; border-left: 4px solid #c2410c; padding-left: 0.75rem; }
+    a { color: #c2410c; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    .btn { display: inline-block; background: #c2410c; color: #fff !important; padding: 0.65rem 1.15rem; border-radius: 0.5rem; font-weight: 700; font-size: 0.9rem; }
+    .btn-sec { background: #1e293b; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.1rem; }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.85rem; margin-top: 1rem; border: 1px solid #cbd5e1; }
+    th { background: #0b1320; color: #fff; text-align: left; padding: 0.65rem; }
+    td { padding: 0.65rem; border-top: 1px solid #e2e8f0; vertical-align: top; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 0.25rem; font-size: 0.8rem; }
+    footer { margin-top: 3rem; padding: 2rem 1.25rem; background: #0b1320; color: #cbd5e1; font-size: 0.85rem; }
+    footer a { color: #fb923c; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div style="font-family:monospace;font-size:0.75rem;color:#fb923c;letter-spacing:0.12em;text-transform:uppercase;font-weight:700;">Open Construction Estimating Reference · MIT License</div>
+      <h1>Commercial Construction CSI MasterFormat Pre-Bid Checklist &amp; Scope Split Matrix</h1>
+      <p style="color:#cbd5e1;max-width:780px;margin:0;">Open-source preconstruction reference maintained by <a href="https://specswift.com/" style="color:#fb923c;">SpecSwift</a> for 1–500 employee general contractors and specialty trade subcontractors reviewing 300–1,500 page project manuals, subcontracts, and addenda.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://specswift.com/">Scan a Spec Book PDF on SpecSwift.com →</a>
+        <a class="btn btn-sec" href="https://specswift.com/csi/">55 6-Digit CSI Section Playbooks</a>
+        <a class="btn btn-sec" href="https://specswift.com/states/">50-State Subcontract &amp; Retainage Matrix</a>
+        <a class="btn btn-sec" href="./csi-prebid-checklist.json">Download Open JSON Dataset</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding-top:1.5rem;padding-bottom:2rem;">
+    <h2>Free Zero-Login Browser Tools for Construction Estimators</h2>
+    <div class="grid">
+      <div class="card">
+        <strong><a href="https://specswift.com/tools/spec-preflight/">Spec PDF Preflight &amp; Local Browser OCR</a></strong>
+        <p style="font-size:0.85rem;color:#475569;margin:0.4rem 0 0;">Count CSI MasterFormat sections, scanned image pages, and Division 00/01 red-flag keywords locally in your browser.</p>
+      </div>
+      <div class="card">
+        <strong><a href="https://specswift.com/tools/bid-exclusions/">15-Trade Bid Proposal Exclusions Builder</a></strong>
+        <p style="font-size:0.85rem;color:#475569;margin:0.4rem 0 0;">Generate CSI-cited proposal scope clarifications and exclusions ready for bid-day letterhead.</p>
+      </div>
+      <div class="card">
+        <strong><a href="https://specswift.com/tools/bid-go-no-go-scorecard/">10-Factor Bid Go / No-Go Scorecard</a></strong>
+        <p style="font-size:0.85rem;color:#475569;margin:0.4rem 0 0;">Score commercial contract risk, retainage, liquidated damages, and labor exposure in 60 seconds.</p>
+      </div>
+      <div class="card">
+        <strong><a href="https://specswift.com/tools/pre-bid-rfi-generator/">Pre-Bid RFI &amp; CSI 01 25 00 Or-Equal Builder</a></strong>
+        <p style="font-size:0.85rem;color:#475569;margin:0.4rem 0 0;">Draft structured pre-bid RFIs and substitution requests before the specification cutoff date.</p>
+      </div>
+    </div>
+
+    <h2>12-Item Commercial Cross-Trade Furnish / Install / Connect Scope Split Matrix</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Scope Gap Item</th><th>CSI Sections</th><th>Typical Furnish</th><th>Typical Install</th><th>Power / Tie-In</th><th>Proposal Clarification Rule</th></tr>
+        </thead>
+        <tbody><tr><td><strong>Concrete Housekeeping Pads &amp; Light-Pole Bases</strong></td><td><code>03 30 00 vs. 22 05 00 / 23 05 00 / 26 05 00</code></td><td>Div 03 Concrete (if dimensioned on S-plans) or Div 22/23/26</td><td>Div 03 Concrete (often excluded unless shown on S-drawings!)</td><td>Anchor bolts/templates by MEP trade</td><td>Exclude pads not explicitly located &amp; dimensioned on Structural drawings (or assign all pads cleanly during GC buyout).</td></tr><tr><td><strong>Duct Smoke Detectors &amp; AHU Shutdown Relays</strong></td><td><code>23 33 00 vs. 26 05 00 vs. 28 31 00 vs. 25 00 00</code></td><td>Div 28 Fire Alarm (housing &amp; head)</td><td>Div 23 Sheet Metal (mounts housing &amp; sampling tubes in duct)</td><td>Div 28 SLC signaling + Div 26 120V power + Div 23/25 BAS fan shutdown</td><td>Spell out Furnish (28) / Mount in Duct (23) / Power &amp; SLC Wire (26/28) on every HVAC &amp; Electrical bid.</td></tr><tr><td><strong>Loose VFDs, Magnetic Starters &amp; Safety Disconnects</strong></td><td><code>23 05 13 / 23 21 23 vs. 26 29 13 / 26 28 16</code></td><td>Div 23 for VFDs (matched to motors); Div 26 for unfused disconnects</td><td>Div 26 mounts &amp; lands line/load power conduits</td><td>Div 26 line/load power; Div 23/25 low-voltage control/interlock wiring</td><td>Check the Mechanical Equipment Schedule 'Furnished By / Wired By' footnotes before closing your electrical or HVAC quote.</td></tr><tr><td><strong>RTU Roof Curbs, Structural Dunnage, Wood Nailers &amp; NDL Flashing</strong></td><td><code>05 12 00 / 06 10 53 / 07 54 00 / 23 74 13</code></td><td>Div 23 furnishes insulated RTU curb; Div 06 treated wood nailers</td><td>Div 05 deck frame; Div 23 sets curb; Div 07 cuts membrane &amp; flashes</td><td>Div 07 must execute membrane tie-in to preserve 20-yr NDL warranty</td><td>Roofers: cap included curb flashings to primary mobilization; HVAC: exclude roof membrane cutting and NDL warranty tie-in.</td></tr><tr><td><strong>UL Through-Penetration Firestopping vs. Head-of-Wall Firecaulk</strong></td><td><code>07 84 13 vs. 07 84 43 / 09 29 00 vs. Div 21–28</code></td><td>Div 09 head-of-wall joint sealant; each MEP trade own pipe/conduit sleeves</td><td>Div 09 drywall joints; Div 21/22/23/26/27/28 own penetrations (or single firestop sub)</td><td>Requires UL system decals &amp; single-manufacturer putty/sealant rule</td><td>Watch Section 07 84 13 clauses mandating ONE single firestop specialty contractor across all trades.</td></tr><tr><td><strong>In-Wall FRTW Wood Blocking &amp; MDF/IDF Plywood Backboards</strong></td><td><code>06 10 53 vs. 09 22 16 vs. 10 28 00 / 26 / 27</code></td><td>Div 06 Rough Carpentry (or pushed onto Div 09 framing sub)</td><td>Div 06 / Div 09 inside stud walls prior to one-side board hang</td><td>Div 27 mounts painted 3/4&quot; ACX FRTW plywood in telecom rooms</td><td>Limit included backing to scheduled Div 10 toilet accessories; exclude undimensioned Owner TV/AV/medical boom backing.</td></tr><tr><td><strong>HVAC Equipment Condensate Drain Piping &amp; Trap Primers</strong></td><td><code>22 13 16 vs. 23 21 13 / 23 81 00</code></td><td>Copper/PVC condensate from AHU/FCU pan to indirect floor sink</td><td>Often claimed 'by Plumbing' in Div 23 and 'by Mechanical' in Div 22!</td><td>Div 22 sets trapped floor drain + electronic trap primer (120V by Div 26)</td><td>Explicitly include or exclude equipment condensate piping from AHU drain pan to indirect waste receptor.</td></tr><tr><td><strong>Underground MEP Trench Spoils Haul-Off, Bedding &amp; Slab Pour-Back</strong></td><td><code>31 23 16 / 03 30 00 vs. 22 05 00 / 26 05 43</code></td><td>Imported sand/pea-gravel bedding + 15-mil vapor barrier repair tape</td><td>Div 22/26 excavates interior trench; spoils haul-off &amp; concrete pour-back disputed</td><td>Div 03 vapor-retarder tape &amp; dowel concrete slab patch</td><td>MEP subs: exclude off-site spoils haul-off, rock hammering, dewatering, and structural concrete/vapor-barrier pour-back.</td></tr><tr><td><strong>Cutting, Patching &amp; Finish Painting Around Retrofits</strong></td><td><code>01 73 29 Cutting and Patching vs. 09 29 00 / 09 91 00</code></td><td>Section 01 73 29 often shifts cutting/patching onto each trade!</td><td>Finish drywall/ceiling/paint patching best performed by Div 09</td><td>X-ray / GPR slab scanning prior to core drilling</td><td>Exclude GPR slab X-ray scanning, structural framing modifications, and finish drywall/paint patching.</td></tr><tr><td><strong>Temporary Construction Power &amp; Permanent HVAC Temp-Heat Warranty</strong></td><td><code>01 51 13 &amp; 01 51 23 vs. 23 00 00 / 26 00 00</code></td><td>Spider boxes/temp LED stringers (26); temp unit heaters (GC/23)</td><td>Using permanent RTUs for winter drywall heat voids/consumes factory warranty!</td><td>Utility consumption bills &amp; MERV-13 construction filter sets</td><td>Exclude running permanent HVAC for construction dry-out (or price duct cleaning + filter changes + factory warranty extension).</td></tr><tr><td><strong>Electrified Door Hardware, ADA Auto-Operators &amp; Card Readers</strong></td><td><code>08 71 00 vs. 26 05 00 vs. 28 13 00</code></td><td>Div 08 electric locks/strikes/EPTs/power supplies; Div 28 card readers</td><td>Div 08/06 hangs hardware; Div 28 pulls low-voltage composite cable</td><td>Div 26 brings 120V circuit + fire-alarm drop relay to power supply</td><td>Request a single Door Hardware Wiring Responsibility Matrix RFI prior to bid whenever electrified sets appear in 08 71 00.</td></tr><tr><td><strong>Division 01 Silent Overhead: Hoisting, BIM LOD 350 &amp; Cx Standby</strong></td><td><code>01 31 00 (BIM), 01 54 00 (Cranes), 01 91 13 (Commissioning)</code></td><td>3D Revit BIM modeling &amp; weekly clash meetings + CxA functional test sheets</td><td>20–60+ unbilled foreman/tech hours standing by for CxA &amp; TAB sign-offs</td><td>Architect/Engineer Revit (.rvt) base model release waivers</td><td>Verify BIM LOD level (LOD 300 vs. 350/400) and cap included Commissioning field-testing standby to [X] man-hours.</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="grid" style="margin-top:2rem;">
+      <div class="card">
+        <h3 style="margin-top:0;"><a href="https://specswift.com/trades/">15 CSI Trade Division Checklists</a></h3>
+        <ul style="padding-left:1.2rem;font-size:0.88rem;"><li><a href="https://specswift.com/trades/electrical/">CSI Div 26 — Electrical Subcontractors (Division 26)</a></li><li><a href="https://specswift.com/trades/hvac/">CSI Div 23 — HVAC &amp; Mechanical Contractors (Division 23)</a></li><li><a href="https://specswift.com/trades/plumbing/">CSI Div 22 — Plumbing &amp; Piping Contractors (Division 22)</a></li><li><a href="https://specswift.com/trades/fire-suppression/">CSI Div 21 — Fire Protection &amp; Sprinkler Contractors (Division 21)</a></li><li><a href="https://specswift.com/trades/concrete/">CSI Div 03 — Concrete &amp; Structural Subcontractors (Division 03)</a></li><li><a href="https://specswift.com/trades/structural-steel-metals/">CSI Div 05 — Structural Steel &amp; Misc Metals Contractors (Division 05)</a></li><li><a href="https://specswift.com/trades/masonry/">CSI Div 04 — Masonry &amp; Veneer Subcontractors (Division 04)</a></li><li><a href="https://specswift.com/trades/roofing/">CSI Div 07 — Roofing &amp; Building Envelope Contractors (Division 07)</a></li><li><a href="https://specswift.com/trades/openings-glazing/">CSI Div 08 — Doors, Frames, Hardware &amp; Glazing Subs (Division 08)</a></li><li><a href="https://specswift.com/trades/drywall-finishes/">CSI Div 09 — Drywall, Metal Framing &amp; Acoustical Subs (Division 09)</a></li><li><a href="https://specswift.com/trades/flooring-tile/">CSI Div 09 — Commercial Flooring, Resilient, Carpet &amp; Tile Subs (09 30–09 68)</a></li><li><a href="https://specswift.com/trades/painting-coatings/">CSI Div 09 — Commercial Painting, Wallcovering &amp; Coatings Subs (09 90 00)</a></li><li><a href="https://specswift.com/trades/low-voltage-fire-alarm/">CSI Div 27 — Low-Voltage, Structured Cabling &amp; Fire Alarm Subs (Div 27–28)</a></li><li><a href="https://specswift.com/trades/earthwork-utilities/">CSI Div 31 — Earthwork, Excavation &amp; Site Utility Contractors (Div 31–33)</a></li><li><a href="https://specswift.com/trades/general-contractors/">CSI Div 00 — Small-to-Mid General Contractors (1–500 Employees)</a></li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;"><a href="https://specswift.com/clauses/">16 Construction Contract Redline Guides</a></h3>
+        <ul style="padding-left:1.2rem;font-size:0.88rem;"><li><a href="https://specswift.com/clauses/pay-if-paid/">Pay-if-Paid vs. Pay-When-Paid Clauses in Construction</a></li><li><a href="https://specswift.com/clauses/liquidated-damages/">Uncapped Liquidated Damages &amp; Short Delay-Notice Waivers</a></li><li><a href="https://specswift.com/clauses/no-damage-for-delay/">No-Damage-for-Delay Clauses in Construction Contracts</a></li><li><a href="https://specswift.com/clauses/indemnification/">Indemnification &amp; Duty-to-Defend Clauses (Type I vs. Comparative Fault)</a></li><li><a href="https://specswift.com/clauses/delegated-design/">Delegated Design &amp; PE-Stamped Submittal Clauses</a></li><li><a href="https://specswift.com/clauses/attic-stock/">Attic Stock &amp; Maintenance Extra Materials Clauses</a></li><li><a href="https://specswift.com/clauses/waiver-of-subrogation/">Insurance Traps: $10M Umbrella, Waiver of Subrogation &amp; Primary Non-Contributory</a></li><li><a href="https://specswift.com/clauses/material-escalation-tariffs/">Material Price Escalation, Tariff Surcharges &amp; 30-Day Bid Hold Clauses</a></li><li><a href="https://specswift.com/clauses/retainage-release/">10% Retainage Traps &amp; Early-Trade Line-Item Retainage Release</a></li><li><a href="https://specswift.com/clauses/differing-site-conditions/">Differing Site Conditions (Type I &amp; II) vs. Geotech Disclaimer Traps</a></li><li><a href="https://specswift.com/clauses/flow-down-clauses/">Subcontract Flow-Down ('Conduit') Clauses &amp; Blind Prime Incorporation</a></li><li><a href="https://specswift.com/clauses/consequential-damages/">Mutual Waiver of Consequential Damages (Lost Rent &amp; Operating Revenue)</a></li><li><a href="https://specswift.com/clauses/warranty-vs-correction-period/">The '1-Year Warranty' Myth: AIA §12.2.2 Correction Period vs. §3.5 Warranty</a></li><li><a href="https://specswift.com/clauses/prevailing-wage-buy-america/">Prevailing Wage (Davis-Bacon) &amp; Buy America (BABA) Domestic Spec Traps</a></li><li><a href="https://specswift.com/clauses/change-order-markup-notice/">Change Order O&amp;P Markup Caps (5%), Mandatory CCDs &amp; 48-Hour Claim Waivers</a></li><li><a href="https://specswift.com/clauses/allowances-alternates-unit-prices/">Division 01 Cash Allowances (01 21 00), Alternates &amp; Unit-Price Traps</a></li></ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Maintained by <a href="https://specswift.com/">SpecSwift</a> (C. H. Mollenry and Co., Dublin, OH) · <a href="https://specswift.com/guide/">Estimator User Guide</a> · <a href="https://specswift.com/security/">Confidential Bid-Vault Security Architecture</a> · <a href="https://specswift.com/blog/">Construction Spec Review Blog</a> · <a href="https://github.com/specswift/specswift.github.io">GitHub Repository (MIT)</a>
+    </div>
+  </footer>
+</body>
+</html>
