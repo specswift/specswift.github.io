@@ -1,164 +1,109 @@
 {
-  "name": "Open Commercial Construction Pre-Bid Specification Checklist & Cross-Trade Scope Matrix",
-  "version": "2026.12",
+  "name": "SpecSwift Open Commercial Construction CSI MasterFormat Pre-Bid Checklist & 18-Row Scope Split Matrix",
+  "version": "2.1.0",
+  "updated": "2026-12-26",
   "license": "MIT",
   "maintainer": {
     "name": "SpecSwift (C. H. Mollenry and Co.)",
     "url": "https://specswift.com/",
-    "csiEncyclopedia": "https://specswift.com/csi/",
-    "stateRetainageMatrix": "https://specswift.com/states/",
-    "freeTools": [
-      "https://specswift.com/tools/spec-preflight/",
-      "https://specswift.com/tools/bid-exclusions/",
-      "https://specswift.com/tools/bid-go-no-go-scorecard/",
-      "https://specswift.com/tools/pre-bid-rfi-generator/"
-    ]
+    "openapi": "https://specswift.com/openapi.json",
+    "rss": "https://specswift.com/rss.xml"
   },
-  "csiDivisions": [
+  "freeTools": [
     {
-      "code": "00",
-      "name": "Procurement & Contracting (Front-End)",
-      "alwaysIncluded": true
+      "url": "https://specswift.com/tools/spec-preflight/",
+      "title": "Spec PDF Preflight & Local Browser OCR",
+      "desc": "Count CSI MasterFormat sections, scanned image pages, and Division 00/01 red-flag keywords locally in your browser."
     },
     {
-      "code": "01",
-      "name": "General Requirements (Front-End)",
-      "alwaysIncluded": true
+      "url": "https://specswift.com/tools/markup-margin-bond-calculator/",
+      "title": "Markup vs. Gross Margin & Surety Bond Calculator",
+      "desc": "Convert ASC 606 gross margin vs. markup and solve SFAA Class B sliding-scale bond-on-bond gross-up."
     },
     {
-      "code": "02",
-      "name": "Existing Conditions / Demolition"
+      "url": "https://specswift.com/tools/labor-burden-davis-bacon-calculator/",
+      "title": "True Hourly Labor Burden & Davis-Bacon Fringe Calculator",
+      "desc": "Calculate productive hourly labor burden (1,650 vs. 2,080 hrs) and 29 CFR Part 5 cash-fringe payroll tax drag."
     },
     {
-      "code": "03",
-      "name": "Concrete"
+      "url": "https://specswift.com/tools/scope-letter-bid-leveling/",
+      "title": "Unpriced Pre-Bid Scope Letter & GC Bid-Leveling Matrix",
+      "desc": "Build 24–48 hr subcontractor scope letters (with AIA A401 Exhibit survival) and 3-sub GC plug matrices."
     },
     {
-      "code": "04",
-      "name": "Masonry"
+      "url": "https://specswift.com/tools/earthwork-shrink-swell-calculator/",
+      "title": "Earthwork BCY / LCY / CCY Shrink-Swell & Spoils Calculator",
+      "desc": "Convert bank, loose, and compacted cubic yards across 10 soil/rock classes plus footing displacement truckloads."
     },
     {
-      "code": "05",
-      "name": "Metals / Structural Steel"
+      "url": "https://specswift.com/tools/retainage-cash-flow-calculator/",
+      "title": "Retainage Cash-Flow Drag & Financing Interest Calculator",
+      "desc": "Model 5% vs. 10% retainage working-capital troughs, credit-line APR interest drag, and net margin erosion."
     },
     {
-      "code": "06",
-      "name": "Wood, Plastics & Composites"
+      "url": "https://specswift.com/tools/lien-deadline-calculator/",
+      "title": "50-State Mechanic’s Lien & Preliminary Notice Calculator",
+      "desc": "Compute state statutory preliminary notice, NOI, and lien recording deadlines with .ics calendar export."
     },
     {
-      "code": "07",
-      "name": "Thermal & Moisture Protection / Roofing"
+      "url": "https://specswift.com/tools/change-order-calculator/",
+      "title": "Change Order Pricing & CSI 01 26 00 Markup Cap Calculator",
+      "desc": "Quantify P&L margin loss from 5%/5% Division 01 OH&P caps and export itemized COR pricing sheets."
     },
     {
-      "code": "08",
-      "name": "Openings (Doors, Frames, Hardware, Glazing)"
+      "url": "https://specswift.com/tools/bid-exclusions/",
+      "title": "15-Trade Bid Proposal Exclusions Builder",
+      "desc": "Generate CSI-cited proposal scope clarifications and exclusions ready for bid-day letterhead."
     },
     {
-      "code": "09",
-      "name": "Finishes (Drywall, Flooring, Paint, Ceilings)"
+      "url": "https://specswift.com/tools/bid-go-no-go-scorecard/",
+      "title": "10-Factor Bid Go / No-Go Risk Scorecard",
+      "desc": "Score commercial contract risk, retainage, liquidated damages, and labor exposure in 60 seconds."
     },
     {
-      "code": "10",
-      "name": "Specialties & Signage"
+      "url": "https://specswift.com/tools/pre-bid-rfi-generator/",
+      "title": "Pre-Bid RFI & CSI 01 25 00 Or-Equal Builder",
+      "desc": "Draft structured pre-bid RFIs and substitution requests before the specification cutoff date."
     },
     {
-      "code": "11",
-      "name": "Equipment"
-    },
-    {
-      "code": "12",
-      "name": "Furnishings & Casework"
-    },
-    {
-      "code": "13",
-      "name": "Special Construction"
-    },
-    {
-      "code": "14",
-      "name": "Conveying Equipment (Elevators & Lifts)"
-    },
-    {
-      "code": "21",
-      "name": "Fire Suppression"
-    },
-    {
-      "code": "22",
-      "name": "Plumbing"
-    },
-    {
-      "code": "23",
-      "name": "HVAC / Mechanical"
-    },
-    {
-      "code": "25",
-      "name": "Integrated Automation / BAS Controls"
-    },
-    {
-      "code": "26",
-      "name": "Electrical"
-    },
-    {
-      "code": "27",
-      "name": "Communications / Low Voltage / AV"
-    },
-    {
-      "code": "28",
-      "name": "Electronic Safety & Security / Fire Alarm"
-    },
-    {
-      "code": "31",
-      "name": "Earthwork / Excavation & Shoring"
-    },
-    {
-      "code": "32",
-      "name": "Exterior Improvements / Paving & Striping"
-    },
-    {
-      "code": "33",
-      "name": "Utilities"
-    },
-    {
-      "code": "34",
-      "name": "Transportation (Roadways, Bridges & Traffic Signals)"
-    },
-    {
-      "code": "35",
-      "name": "Waterway & Marine Construction"
-    },
-    {
-      "code": "40",
-      "name": "Process Interconnections (Piping & Instrumentation)"
-    },
-    {
-      "code": "41",
-      "name": "Material Processing & Handling Equipment"
-    },
-    {
-      "code": "42",
-      "name": "Process Heating, Cooling & Drying Equipment"
-    },
-    {
-      "code": "43",
-      "name": "Process Gas & Liquid Handling, Purification & Storage"
-    },
-    {
-      "code": "44",
-      "name": "Pollution & Waste Control Equipment"
-    },
-    {
-      "code": "45",
-      "name": "Industry-Specific Manufacturing Equipment"
-    },
-    {
-      "code": "46",
-      "name": "Water & Wastewater Equipment"
-    },
-    {
-      "code": "48",
-      "name": "Electrical Power Generation (Solar / PV & On-Site)"
+      "url": "https://specswift.com/templates/",
+      "title": "8 Free Excel (.csv) & Word (.doc) Estimating Templates",
+      "desc": "Download zero-login Bid Leveling, Div 01 Cost Matrix, RFI Log, Scope Letter, and A401 Redline Rider files."
     }
   ],
-  "crossTradeScopeSplits": [
+  "referenceHubs": [
+    {
+      "url": "https://specswift.com/csi/",
+      "title": "85 6-Digit CSI MasterFormat Section Playbooks",
+      "desc": "Part 1, Part 2 & Part 3 pre-bid traps, exclusions, and RFIs across Divisions 00–33."
+    },
+    {
+      "url": "https://specswift.com/standards/",
+      "title": "100 Construction Testing & Material Standards",
+      "desc": "Plain-English cost decoders for ASTM, NFPA, UL, SMACNA, ACI, AISC, NEC, and BABA/DBRA specs."
+    },
+    {
+      "url": "https://specswift.com/contracts/",
+      "title": "12 Standard Contract Form Red-Flag Decoders",
+      "desc": "Fair-use pre-bid checklists for AIA A401, A201, A101, A133, A701, G702, ConsensusDocs, EJCDC & FAR."
+    },
+    {
+      "url": "https://specswift.com/glossary/",
+      "title": "120 Blueprint & Specification Acronym Dictionary",
+      "desc": "Verified definitions and bid gotchas for OFCI, NIC, VIF, BOD, UNO, SOFF, AIC, MC-HCF, FSD, and more."
+    },
+    {
+      "url": "https://specswift.com/states/",
+      "title": "50-State Commercial Subcontract & Lien Matrix",
+      "desc": "State-by-state retainage caps, pay-if-paid enforceability, anti-indemnity statutes, and lien windows."
+    },
+    {
+      "url": "https://specswift.com/research/spec-risk-benchmark/",
+      "title": "2027 U.S. Commercial Spec & Statutory Risk Dataset",
+      "desc": "Open CC-BY-4.0 CSV dataset and statutory prevalence benchmark across 50 states and 35 CSI divisions."
+    }
+  ],
+  "crossTradeScopeSplitMatrix": [
     {
       "item": "Concrete Housekeeping Pads & Light-Pole Bases",
       "specSections": "03 30 00 vs. 22 05 00 / 23 05 00 / 26 05 00",
@@ -170,18 +115,18 @@
     {
       "item": "Duct Smoke Detectors & AHU Shutdown Relays",
       "specSections": "23 33 00 vs. 26 05 00 vs. 28 31 00 vs. 25 00 00",
-      "furnish": "Div 28 Fire Alarm (housing & head)",
-      "install": "Div 23 Sheet Metal (mounts housing & sampling tubes in duct)",
-      "powerConnect": "Div 28 SLC signaling + Div 26 120V power + Div 23/25 BAS fan shutdown",
-      "proposalTip": "Spell out Furnish (28) / Mount in Duct (23) / Power & SLC Wire (26/28) on every HVAC & Electrical bid."
+      "furnish": "Div 28 Fire Alarm (housing & head; verify IMC § 606.2.1 Return >2,000 CFM vs. NFPA 90A § 6.4.2.1 Supply >2,000 CFM)",
+      "install": "Div 23 Sheet Metal (mounts housing, sampling tubes & duct access door)",
+      "powerConnect": "Div 28 SLC + NFPA 72 § 21.2.4 shutdown relay ≤3 ft of starter/VFD; Div 26 120V power; Div 23/25 BAS status",
+      "proposalTip": "Spell out Furnish (28) / Mount in Duct (23) / Power & ≤3-ft NFPA 72 § 21.2.4 Relay (26/28) — and verify IMC § 606.2.1 return vs. NFPA 90A § 6.4.2.1 supply counts."
     },
     {
       "item": "Loose VFDs, Magnetic Starters & Safety Disconnects",
       "specSections": "23 05 13 / 23 21 23 vs. 26 29 13 / 26 28 16",
-      "furnish": "Div 23 for VFDs (matched to motors); Div 26 for unfused disconnects",
-      "install": "Div 26 mounts & lands line/load power conduits",
-      "powerConnect": "Div 26 line/load power; Div 23/25 low-voltage control/interlock wiring",
-      "proposalTip": "Check the Mechanical Equipment Schedule 'Furnished By / Wired By' footnotes before closing your electrical or HVAC quote."
+      "furnish": "Div 23 for VFDs (matched to motors); Div 26 for NEC § 430.102(A)&(B) dual 'In Sight ≤50 ft' disconnects",
+      "install": "Div 26 mounts VFD & dual disconnects at BOTH VFD and rooftop/remote motor + lands line/load conduits",
+      "powerConnect": "Div 26 line/load power + early-break aux VFD interlock contact at motor disconnect; Div 23/25 BAS control wiring",
+      "proposalTip": "Check Mechanical Equipment Schedule footnotes AND carry NEC § 430.102(A)&(B) dual 'In Sight ≤50 ft' disconnects (with early-break aux interlock contact at rooftop motor)."
     },
     {
       "item": "RTU Roof Curbs, Structural Dunnage, Wood Nailers & NDL Flashing",
@@ -254,6 +199,54 @@
       "install": "20–60+ unbilled foreman/tech hours standing by for CxA & TAB sign-offs",
       "powerConnect": "Architect/Engineer Revit (.rvt) base model release waivers",
       "proposalTip": "Verify BIM LOD level (LOD 300 vs. 350/400) and cap included Commissioning field-testing standby to [X] man-hours."
+    },
+    {
+      "item": "Anchor Rods (ASTM F1554), Embed Plates & Loose Masonry Lintels",
+      "specSections": "05 12 00 vs. 05 50 00 vs. 03 30 00 vs. 04 20 00",
+      "furnish": "05 12 00 Steel Fabricator furnishes structural anchor rods (ASTM F1554, min 4/column per OSHA 1926.755) per ANSI/AISC 303-22 §§ 2.1 & 7.5.1; 05 50 00 Misc Metals furnishes loose masonry lintels & unattached embeds (excluded by 05 12 00 per AISC 303 §§ 2.2 & 7.9)",
+      "install": "03 30 00 Concrete templates, sets in wet concrete, surveys & grouts base plates (AISC 303 § 7.7); 04 20 00 Masonry sets loose lintels",
+      "powerConnect": "Pre-erection anchor-rod survey sign-off & OSHA 1926.755 4-rod column stability compliance",
+      "proposalTip": "05 12 00 bidders: explicitly exclude loose masonry lintels & unattached embeds per AISC 303 §§ 2.2 & 7.9; GCs: assign wet-set templates & base-plate grouting cleanly to 03 30 00."
+    },
+    {
+      "item": "Motorized Combination Fire/Smoke Dampers (UL 555S) & 120V Relays",
+      "specSections": "23 33 00 vs. 26 05 19 vs. 28 31 00",
+      "furnish": "Div 23 furnishes UL 555S FSD, sleeve, retaining angles & duct access door; Div 28 furnishes UL 864 heavy-duty 120V/PAM-1 relay",
+      "install": "Div 23 mounts FSD, sleeve & retaining angles (NEVER pack 07 84 13 firestop caulk in UL 555 expansion sleeves!); Div 26 sets local NEC § 430.102 service switch",
+      "powerConnect": "Div 26 brings constant 120V power; Div 28 wires UL 864 relay (plus dual blade-position monitors if IBC § 909 / NFPA 92 smoke control applies)",
+      "proposalTip": "Check if IBC § 909 / NFPA 92 smoke control applies (requiring dual open/closed blade-position monitor modules per FSD) and keep 07 84 13 firecaulk out of UL 555 expansion gaps."
+    },
+    {
+      "item": "BAS BACnet Cards, OEM Password Startup & 24V VAV Transformers",
+      "specSections": "23 09 00 / 25 50 00 vs. Div 22 / 23 / 26",
+      "furnish": "Equipment divisions (Div 22/23/26) furnish native factory BACnet interface cards ($1.5k–$8k on VRF/chillers/generators) + 1–2 days OEM tech onsite",
+      "install": "Div 26 brings 120V to main DDC panels (plus VAV 120V/24V Class 2 UL 1585 transformers if excluded by 23 09 00)",
+      "powerConnect": "23 09 00 / Div 25 runs CL2P RS-485 bus & point mapping while OEM factory tech unlocks service menus/passwords",
+      "proposalTip": "Require equipment vendors to include native BACnet cards + 1–2 days OEM startup tech support, and assign VAV 120V/24V Class 2 UL 1585 transformers between 23 09 00 and Div 26."
+    },
+    {
+      "item": "Air Barrier Rough-Opening Wraps, Sill Pans & Dissimilar Caulking",
+      "specSections": "07 27 00 vs. 08 41 13 vs. 07 92 00",
+      "furnish": "07 27 00 Air Barrier furnishes wall membrane, rough-opening wrap-in strips & parapet transition sheets; 08 41 13 / 08 44 13 Glazier furnishes aluminum sill pans with welded end dams",
+      "install": "07 27 00 wraps window rough openings & up-and-over roof parapets; 08 41 13 / 08 44 13 installs sill pans & perimeter sealants; 07 92 00 caulks dissimilar exterior joints",
+      "powerConnect": "Verify asphalt vs. silicone chemical compatibility across transitions + AAMA 501.2 / ASTM E1105 water-test coordination",
+      "proposalTip": "Confirm welded-end-dam sill pan ownership in 08 41 13, verify asphaltic-to-silicone compatibility at parapet/window wraps, and test per AAMA 501.2 / ASTM E1105 before drywall closure."
+    },
+    {
+      "item": "The 5'-0\" Building Utility Line, NFPA 24 Riser Sweep & Storm Boots",
+      "specSections": "21 11 00 / 22 11 13 vs. 33 11 00 / 33 41 00 vs. 07 62 00",
+      "furnish": "Div 33 Civil brings C900 / SDR-35 utilities to 5'-0\" outside foundation; NFPA 24 §§ 10.4 & 10.6 UL ductile/stainless fire-riser sweep, 316 SS rods & cast-iron downspout boots split at perimeter",
+      "install": "Assign NFPA 24 fire-riser sweep, concrete thrust block & 316 SS tie rods per state underground fire-main licensing (Div 33 vs. Div 21); Div 07 leaders tie into cast-iron boots/Div 33 storm laterals",
+      "powerConnect": "NFPA 24 200-PSI 2-hr underground hydrostatic flush & witness sign-off prior to interior 21 13 13 riser tie-in",
+      "proposalTip": "Explicitly assign the NFPA 24 §§ 10.4 & 10.6 fire-riser sweep, thrust block, 316 SS rods (per state fire-main license law), and cast-iron roof downspout boots at the 5'-0\" line."
+    },
+    {
+      "item": "Low-Voltage \"Ring & String\" (1\" EMT), UL 2239 J-Hooks & Wet Slab Cat6",
+      "specSections": "26 05 33 vs. 27 05 28 / 27 15 00",
+      "furnish": "Div 26 furnishes 4-11/16\" deep boxes, 1-inch min EMT wall stubs, bushings/strings & sleeves; Div 27 furnishes UL 2239 J-hooks, CMP cable & dual-listed CMR/CMP-Wet Cat6/6A",
+      "install": "Div 26 installs boxes, 1\" min EMT stubs (TIA-569-E Cat6A fill) & TIA-607-D TMGB bonding; Div 27 installs UL 2239 J-hooks every 4–5 ft & CMP + UL 2043 ties in open return plenums (NEC § 300.22(C))",
+      "powerConnect": "Dual-listed CMR/CMP-Wet Cat6/6A required in underslab floor-box conduits (NEC § 300.5(B) wet location & § 800.48 50-ft OSP cap)",
+      "proposalTip": "Div 27: require 4-11/16\" boxes + 1\" min EMT stubs (TIA-569-E) from Div 26 and carry dual-listed CMR/CMP-Wet Cat6/6A for all underslab floor boxes (pure OSP gel cable violates NEC § 800.48 >50 ft)."
     }
   ]
 }
